@@ -76,6 +76,9 @@ Jeremy.
 ### Coinsidencia de los dos sospechosos por placa y por membresia
 ![murderer](images/murderer.png)
 
+### Solución
+
+![solucion](images/solution.png)
 ## Conclusion
 
 Gracias a la información proporcionada acerca del asesino siendo parte de un
